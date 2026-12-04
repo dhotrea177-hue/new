@@ -1,0 +1,6 @@
+{
+  "name": "FolioPDF",
+  "description": "Split PDF documents by page count or equal parts, merge multiple PDFs into one, and export native Python desktop apps built with PyMuPDF, CustomTkinter, and PyQt6.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
